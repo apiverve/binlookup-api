@@ -67,7 +67,7 @@ namespace APIVerve.API.BINLookup
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "bin", new ValidationRule { Type = "string", Required = true, MinLength = 6, MaxLength = 8 } },
+            { "bin", new ValidationRule { Type = "string", Required = true, MinLength = 6, MaxLength = 23 } },
             { "ip", new ValidationRule { Type = "string", Required = false, Format = "ip" } }
         };
 

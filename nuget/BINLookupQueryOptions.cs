@@ -11,7 +11,7 @@ namespace APIVerve.API.BINLookup
     public class BINLookupQueryOptions
     {
         /// <summary>
-        /// The first six digits of the credit card number (BIN)
+        /// The first 6 to 8 digits of the card number (BIN). A full card number is also accepted; only its first 8 digits are used
         /// </summary>
         [JsonProperty("bin")]
         public string Bin { get; set; }
