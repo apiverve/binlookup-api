@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'bin' => ['type' => 'string', 'required' => true, 'minLength' => 6, 'maxLength' => 8],
+        'bin' => ['type' => 'string', 'required' => true, 'minLength' => 6, 'maxLength' => 23],
         'ip' => ['type' => 'string', 'required' => false, 'format' => 'ip']
     ];
 
