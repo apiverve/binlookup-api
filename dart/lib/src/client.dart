@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/binlookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [bin] (required) - The first six digits of the credit card number (BIN) [minLength: 6, maxLength: 8]
+/// * [bin] (required) - The first 6 to 8 digits of the card number (BIN). A full card number is also accepted; only its first 8 digits are used [minLength: 6, maxLength: 23]
 /// * [ip] - Optional IP address of the customer paying with the card. When given, customerIp says which country the IP is in and whether it matches the country that issued the card [format: ip]
 class BinlookupClient {
   final String apiKey;
@@ -58,7 +58,7 @@ class BinlookupClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'bin': ValidationRule(type: 'string', required: true, minLength: 6, maxLength: 8),
+    'bin': ValidationRule(type: 'string', required: true, minLength: 6, maxLength: 23),
     'ip': ValidationRule(type: 'string', required: false, format: 'ip'),
   };
 
