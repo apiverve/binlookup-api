@@ -76,12 +76,17 @@ $client = new Client(
     "brand": "VISA",
     "type": "CREDIT",
     "category": "PURCHASING",
+    "isPrepaid": false,
+    "isCommercial": true,
+    "isReloadable": false,
+    "level": "PURCHASING",
     "country": "UNITED STATES",
     "issuer": {
       "name": "JPMORGAN CHASE BANK N.A. - COMMERCIAL",
       "country": "UNITED STATES",
       "phone": null,
-      "website": null
+      "website": null,
+      "city": null
     },
     "location": {
       "latitude": "37.0902",
