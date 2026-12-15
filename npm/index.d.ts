@@ -25,15 +25,19 @@ declare module '@apiverve/binlookup' {
 
 
   interface BINLookupData {
-      bin:        null | string;
-      brand:      null | string;
-      type:       null | string;
-      category:   null | string;
-      country:    null | string;
-      issuer:     Issuer;
-      location:   Location;
-      number:     Number;
-      customerIP: null;
+      bin:          null | string;
+      brand:        null | string;
+      type:         null | string;
+      category:     null | string;
+      isPrepaid:    boolean | null;
+      isCommercial: boolean | null;
+      isReloadable: boolean | null;
+      level:        null | string;
+      country:      null | string;
+      issuer:       Issuer;
+      location:     Location;
+      number:       Number;
+      customerIP:   null;
   }
   
   interface Issuer {
@@ -41,6 +45,7 @@ declare module '@apiverve/binlookup' {
       country: null | string;
       phone:   null;
       website: null;
+      city:    null;
   }
   
   interface Location {
