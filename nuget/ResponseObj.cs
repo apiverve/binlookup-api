@@ -44,6 +44,18 @@ namespace APIVerve.API.BINLookup
         [JsonProperty("category")]
         public string Category { get; set; }
 
+        [JsonProperty("isPrepaid")]
+        public bool? IsPrepaid { get; set; }
+
+        [JsonProperty("isCommercial")]
+        public bool? IsCommercial { get; set; }
+
+        [JsonProperty("isReloadable")]
+        public bool? IsReloadable { get; set; }
+
+        [JsonProperty("level")]
+        public string Level { get; set; }
+
         [JsonProperty("country")]
         public string Country { get; set; }
 
@@ -73,6 +85,9 @@ namespace APIVerve.API.BINLookup
 
         [JsonProperty("website")]
         public object Website { get; set; }
+
+        [JsonProperty("city")]
+        public object City { get; set; }
     }
 
     public partial class Location
