@@ -60,6 +60,10 @@ class BinlookupData {
   String? brand;
   String? type;
   String? category;
+  bool? isPrepaid;
+  bool? isCommercial;
+  bool? isReloadable;
+  String? level;
   String? country;
   BinlookupDataIssuer? issuer;
   BinlookupDataLocation? location;
@@ -71,6 +75,10 @@ class BinlookupData {
     this.brand,
     this.type,
     this.category,
+    this.isPrepaid,
+    this.isCommercial,
+    this.isReloadable,
+    this.level,
     this.country,
     this.issuer,
     this.location,
@@ -83,6 +91,10 @@ class BinlookupData {
       brand: json['brand'],
       type: json['type'],
       category: json['category'],
+      isPrepaid: json['isPrepaid'],
+      isCommercial: json['isCommercial'],
+      isReloadable: json['isReloadable'],
+      level: json['level'],
       country: json['country'],
       issuer: json['issuer'] != null ? BinlookupDataIssuer.fromJson(json['issuer']) : null,
       location: json['location'] != null ? BinlookupDataLocation.fromJson(json['location']) : null,
@@ -96,12 +108,14 @@ class BinlookupDataIssuer {
   String? country;
   dynamic phone;
   dynamic website;
+  dynamic city;
 
   BinlookupDataIssuer({
     this.name,
     this.country,
     this.phone,
     this.website,
+    this.city,
   });
 
   factory BinlookupDataIssuer.fromJson(Map<String, dynamic> json) => BinlookupDataIssuer(
@@ -109,6 +123,7 @@ class BinlookupDataIssuer {
       country: json['country'],
       phone: json['phone'],
       website: json['website'],
+      city: json['city'],
     );
 }
 

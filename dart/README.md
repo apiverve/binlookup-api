@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_binlookup: ^1.2.7
+  apiverve_binlookup: ^1.2.8
 ```
 
 Then run:
@@ -57,12 +57,17 @@ void main() async {
     "brand": "VISA",
     "type": "CREDIT",
     "category": "PURCHASING",
+    "isPrepaid": false,
+    "isCommercial": true,
+    "isReloadable": false,
+    "level": "PURCHASING",
     "country": "UNITED STATES",
     "issuer": {
       "name": "JPMORGAN CHASE BANK N.A. - COMMERCIAL",
       "country": "UNITED STATES",
       "phone": null,
-      "website": null
+      "website": null,
+      "city": null
     },
     "location": {
       "latitude": "37.0902",
